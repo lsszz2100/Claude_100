@@ -1,5 +1,3 @@
-## 056. Claude Code와 VS Code
-
 난이도: 중급  
 기준일: 2026년 05월 03일
 저자: AI_Innovation_Studio

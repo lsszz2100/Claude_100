@@ -1,5 +1,3 @@
-## 028. 비개발자를 위한 Claude Code 활용
-
 난이도: 초급  
 기준일: 2026년 05월 03일
 저자: AI_Innovation_Studio

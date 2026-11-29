@@ -1,5 +1,3 @@
-## 103. Windows PowerShell 주의사항
-
 저자: AI_Innovation_Studio
 
 Windows에서 Claude Code를 사용할 때는 PowerShell 문법을 기준으로 생각해야 합니다. 인터넷 예제는 macOS/Linux shell 기준인 경우가 많으므로, 명령 치환, 경로, 환경 변수, 삭제 명령을 그대로 복사하면 실패하거나 위험할 수 있습니다.

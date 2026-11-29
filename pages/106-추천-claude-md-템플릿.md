@@ -1,5 +1,3 @@
-## 106. 추천 CLAUDE.md 템플릿
-
 저자: AI_Innovation_Studio
 
 `CLAUDE.md`는 Claude Code가 프로젝트를 이해할 때 참고하는 장기 지침입니다. 좋은 `CLAUDE.md`는 길지 않지만, 실행 명령과 금지사항, 검증 기준이 명확합니다.

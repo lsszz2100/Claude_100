@@ -1,5 +1,3 @@
-## 104. WikiDocs GitHub 출판 가이드
-
 저자: AI_Innovation_Studio
 
 WikiDocs용 원고를 GitHub로 관리하면 원고, 이미지, 목차, 수정 이력을 함께 다룰 수 있습니다. 핵심은 단순한 폴더 구조와 깨지지 않는 상대 경로입니다.

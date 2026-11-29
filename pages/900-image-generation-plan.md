@@ -1,5 +1,3 @@
-## 900. 이미지 생성 계획
-
 
 저자: AI_Innovation_Studio
 

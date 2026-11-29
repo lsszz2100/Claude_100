@@ -1,5 +1,3 @@
-## 098. Agent Teams와 병렬 작업
-
 난이도: 고급  
 기준일: 2026년 05월 03일
 저자: AI_Innovation_Studio

@@ -1,5 +1,3 @@
-## 017. Claude에게 비교시키는 법
-
 난이도: 초급  
 기준일: 2026년 05월 03일
 저자: AI_Innovation_Studio

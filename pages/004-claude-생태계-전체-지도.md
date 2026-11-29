@@ -1,5 +1,3 @@
-## 004. Claude 생태계 전체 지도
-
 난이도: 초급  
 기준일: 2026년 05월 03일
 저자: AI_Innovation_Studio
