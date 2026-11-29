@@ -1,4 +1,4 @@
-# 업데이트 3. Claude Code Code Mode — 여러 도구를 한 번에 부리기
+## 업데이트 3. Claude Code Code Mode — 여러 도구를 한 번에 부리기
 
 > **2026년 11월 Claude Code에 들어온 실험적 기능입니다. 켜는 방법과 언제 쓸지 정리합니다.**
 
