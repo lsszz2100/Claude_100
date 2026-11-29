@@ -2,7 +2,7 @@
 기준일: 2026년 05월 03일
 저자: AI_Innovation_Studio
 
-![프로덕션 파이프라인](../assets/09-production-pipeline.png)
+![프로덕션 파이프라인](../assets/09-production-pipeline-v2.png)
 
 ### 핵심 개념
 
