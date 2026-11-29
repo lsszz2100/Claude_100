@@ -10,6 +10,12 @@
 
 따라서 `description`은 가장 중요합니다. “무엇을 하는지”와 “언제 사용해야 하는지”를 함께 적어야 합니다.
 
+공식 문서도 Skill을 `SKILL.md` 한 파일로 정의하고, 필요할 때만 본문을 읽는 구조로 설명합니다.
+
+![Claude Code 문서의 Skills 안내](../assets/ss-04-skills-docs.png)
+
+*`SKILL.md`에 지시를 적어 두면 Claude가 상황에 맞춰 Skill을 불러옵니다. 기존 `.claude/commands/` 명령은 Skill로 통합되었고, 파일은 그대로 동작합니다.*
+
 ### 기본 템플릿
 
 ```markdown

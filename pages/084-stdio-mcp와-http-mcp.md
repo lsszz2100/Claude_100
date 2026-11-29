@@ -10,6 +10,12 @@ MCP는 클라이언트와 서버가 JSON-RPC 메시지를 주고받는 구조입
 
 어떤 transport를 쓰느냐에 따라 보안, 배포, 인증, 운영 방식이 달라집니다.
 
+서버를 등록할 때는 transport와 실행 명령을 함께 지정합니다. 아래는 CLI에서 서버 추가 옵션과 예시를 확인한 화면입니다.
+
+![`claude mcp add` 옵션과 예시](../assets/ss-07-mcp-add.png)
+
+*`--transport http`로 원격 서버를, `--` 뒤에 실행 명령을 적어 로컬(stdio) 서버를 붙입니다.*
+
 ### stdio transport
 
 stdio 방식에서는 Claude Code가 MCP 서버를 로컬 subprocess로 실행합니다. 서버는 stdin으로 JSON-RPC 메시지를 받고 stdout으로 응답합니다.

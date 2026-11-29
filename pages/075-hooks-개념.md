@@ -10,6 +10,12 @@ Hooks는 Claude Code의 특정 순간에 자동 실행되는 사용자 정의 �
 
 공식 문서 기준으로 Hooks는 `PreToolUse`, `PostToolUse`, `UserPromptSubmit`, `Notification`, `Stop`, `SubagentStop`, `PreCompact`, `SessionStart`, `SessionEnd` 같은 이벤트에 연결할 수 있습니다.
 
+이벤트 이름과 설정 형식은 공식 레퍼런스에 정리되어 있습니다.
+
+![Claude Code 문서의 Hooks 레퍼런스](../assets/ss-05-hooks-docs.png)
+
+*이벤트 목록, 설정 스키마, JSON 입출력 형식이 한 페이지에 정리되어 있습니다. 구현 전에 한 번 훑어 보면 설정 오류를 줄일 수 있습니다.*
+
 ### Hooks가 필요한 이유
 
 Hooks는 다음 작업에 유용합니다.

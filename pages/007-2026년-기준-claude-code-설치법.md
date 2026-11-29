@@ -10,6 +10,12 @@ Claude Code 설치법은 시간이 지나며 바뀝니다. 2026년 05월 06일 �
 
 따라서 과거 블로그나 예전 답변에서 본 설치 명령을 그대로 따라 하기보다, 먼저 공식 문서에서 자신의 운영체제와 터미널에 맞는 명령을 확인해야 합니다. 예전에는 `npm install -g @anthropic-ai/claude-code`를 안내했지만, 2026년 11월 공식 문서의 기본 경로는 Native Install입니다. npm으로 설치한 기록이 있다면 Native Install로 옮겨 두는 편이 안전합니다(이전 버전에서 새 모델을 호출하면 실패할 수 있으므로 `claude update`로 먼저 올리는 습관도 함께 들이세요).
 
+설치가 끝났다면 버전과 옵션이 정상적으로 출력되는지 먼저 확인합니다. 아래는 실제 터미널에서 `claude --version`과 `claude --help`를 실행한 결과입니다.
+
+![Claude Code 설치 확인 — 버전과 CLI 옵션](../assets/ss-01-claude-version-help.png)
+
+*Claude Code 2.1.332 기준 실행 화면입니다. 첫 줄에 버전이 출력되면 설치가 끝난 것이고, 이어지는 옵션 목록에서 사용할 수 있는 인자를 확인할 수 있습니다.*
+
 ### 공식 설치 흐름
 
 가장 먼저 선택할 방식은 Native Install입니다.
