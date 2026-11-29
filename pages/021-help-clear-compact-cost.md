@@ -151,3 +151,8 @@ Claude Code의 slash command는 대화 중에 Claude Code의 동작을 제어하
 ### 다음 단계
 
 다음 장에서는 Claude Code가 프로젝트 파일을 어떻게 읽고, 어떤 순서로 코드베이스를 요약하게 만들면 좋은지 배웁니다.
+
+
+> **2026년 11월 기준 추가** — `/cost`로 보이는 비용 감각은 모델과 effort에 따라 크게 달라집니다. 지금은 모델을 키우기 전에 `/effort`로 추론 강도를 조절하는 편이 비용 대비 효율이 좋습니다. Part 12 업데이트 2를 참고하세요.
+>
+> 참고한 공식 문서: Model configuration(effort) https://code.claude.com/docs/en/model-config · Models overview(가격) https://platform.claude.com/docs/en/models/overview

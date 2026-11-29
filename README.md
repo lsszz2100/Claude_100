@@ -9,7 +9,7 @@
 
 Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, 배포, 운영까지 한 번에 연결하는 실전형 100선 원고입니다.
 
-- 기준일: 2026년 05월 03일
+- 기준일: 2026년 11월 29일 (본문 2026년 5월 기준 + Part 12 업데이트 추가)
 - 저자: AI_Innovation_Studio
 - GitHub: https://github.com/lsszz2100/Claude_100
 - 라이선스: MIT License
@@ -24,6 +24,7 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 - [명령어 치트시트](pages/101-명령어-치트시트.md)
 - [팀 도입 가이드](pages/118-팀-도입-가이드.md)
 - [최종 프로젝트 10개](pages/120-최종-프로젝트-10개.md)
+- [2026년 11월 업데이트(Claude 5.5 세대)](pages/upd-00-part.md)
 
 ## 이 책에서 다루는 것
 
