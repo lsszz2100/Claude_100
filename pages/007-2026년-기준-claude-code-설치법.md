@@ -8,7 +8,7 @@
 
 Claude Code 설치법은 시간이 지나며 바뀝니다. 2026년 05월 06일 기준으로는 Claude Code 공식 문서의 한국어 개요와 고급 설정 문서를 우선해야 합니다. 현재 공식 문서는 Native Install을 권장 설치 방식으로 안내하고, Homebrew, WinGet, Linux 패키지 관리자, npm을 대체 경로로 함께 설명합니다.
 
-따라서 과거 블로그나 예전 답변에서 본 설치 명령을 그대로 따라 하기보다, 먼저 공식 문서에서 자신의 운영체제와 터미널에 맞는 명령을 확인해야 합니다. `npm install -g @anthropic-ai/claude-code`는 여전히 가능한 설치 방식이지만, 기본 추천 경로는 Native Install입니다.
+따라서 과거 블로그나 예전 답변에서 본 설치 명령을 그대로 따라 하기보다, 먼저 공식 문서에서 자신의 운영체제와 터미널에 맞는 명령을 확인해야 합니다. 예전에는 `npm install -g @anthropic-ai/claude-code`를 안내했지만, 2026년 11월 공식 문서의 기본 경로는 Native Install입니다. npm으로 설치한 기록이 있다면 Native Install로 옮겨 두는 편이 안전합니다(이전 버전에서 새 모델을 호출하면 실패할 수 있으므로 `claude update`로 먼저 올리는 습관도 함께 들이세요).
 
 ### 공식 설치 흐름
 
