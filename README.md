@@ -16,7 +16,7 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 - 형식: WikiDocs 출판용 Markdown 원고
 - 대상: Claude 입문자, 실무 개발자, 자동화 담당자, AI 제품 기획자, 팀 리더
 
-## 바로 보기
+바로 보기
 
 - [GitHub 저장소](https://github.com/lsszz2100/Claude_100)
 - [전체 목차](TOC.md)
@@ -26,21 +26,19 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 - [최종 프로젝트 10개](pages/120-최종-프로젝트-10개.md)
 - [2026년 11월 업데이트(Claude 5.5 세대)](pages/upd-00-part.md)
 
-## 이 책에서 다루는 것
+이 책에서 다루는 것
 
 이 저장소는 Claude를 단순 대화 도구로 쓰는 단계를 넘어, 실제 프로젝트를 읽고 수정하고 검증하는 작업 흐름까지 다룹니다.
 
-| 영역 | 내용 |
-| --- | --- |
-| Claude 입문 | Claude, Claude Code, Web, Desktop, CLI, IDE의 차이 |
-| 프롬프트 기초 | 역할, 목표, 맥락, 제약, 결과 형식 지정 |
-| Claude Code 실무 | 파일 읽기, 작은 수정, 테스트, Git 변경 검토 |
-| 프로젝트 운영 | `CLAUDE.md`, PRD, progress 문서, 세션 관리 |
-| 자동화 확장 | Skills, Hooks, MCP, Subagents, Agent Teams |
-| 프로덕션 | 보안, CI/CD, Docker, 모니터링, 비용 최적화 |
-| 부록 | 템플릿, 체크리스트, WikiDocs 출판 가이드 |
+- Claude 입문 — Claude, Claude Code, Web, Desktop, CLI, IDE의 차이
+- 프롬프트 기초 — 역할, 목표, 맥락, 제약, 결과 형식 지정
+- Claude Code 실무 — 파일 읽기, 작은 수정, 테스트, Git 변경 검토
+- 프로젝트 운영 — `CLAUDE.md`, PRD, progress 문서, 세션 관리
+- 자동화 확장 — Skills, Hooks, MCP, Subagents, Agent Teams
+- 프로덕션 — 보안, CI/CD, Docker, 모니터링, 비용 최적화
+- 부록 — 템플릿, 체크리스트, WikiDocs 출판 가이드
 
-## 추천 학습 경로
+추천 학습 경로
 
 처음 읽는다면 아래 순서를 권장합니다.
 
@@ -55,7 +53,7 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 
 개발 경험이 있다면 031번부터 시작해도 됩니다. 팀 도입이 목적이라면 083번 MCP, 092번 Subagents, 100번 운영 전략, 118번 팀 도입 가이드를 먼저 보는 것도 좋습니다.
 
-## 저장소 구조
+저장소 구조
 
 ```text
 README.md
@@ -66,16 +64,14 @@ tools/
 LICENSE
 ```
 
-| 경로 | 설명 |
-| --- | --- |
-| `README.md` | GitHub용 프로젝트 소개 |
-| `TOC.md` | WikiDocs용 전체 목차 |
-| `pages/` | 본문 원고 |
-| `assets/` | 표지와 장별 이미지 |
-| `tools/` | 원고 생성과 출판 전 검증 스크립트 |
-| `LICENSE` | MIT License 전문 |
+- `README.md` — GitHub용 프로젝트 소개
+- `TOC.md` — WikiDocs용 전체 목차
+- `pages/` — 본문 원고
+- `assets/` — 표지와 장별 이미지
+- `tools/` — 원고 생성과 출판 전 검증 스크립트
+- `LICENSE` — MIT License 전문
 
-## 검증
+검증
 
 커밋 전에는 다음 검증을 실행합니다.
 
@@ -93,7 +89,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\check_wikidocs_book.ps1
 - 토큰, private key, secret assignment 패턴
 - 커밋하면 안 되는 문서 확장자
 
-## 라이선스
+라이선스
 
 이 저장소는 [MIT License](LICENSE)를 따릅니다.
 
