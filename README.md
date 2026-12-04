@@ -55,14 +55,12 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 
 저장소 구조
 
-```text
 README.md
 TOC.md
 pages/
 assets/
 tools/
 LICENSE
-```
 
 - `README.md` — GitHub용 프로젝트 소개
 - `TOC.md` — WikiDocs용 전체 목차
@@ -75,9 +73,7 @@ LICENSE
 
 커밋 전에는 다음 검증을 실행합니다.
 
-```powershell
 powershell -ExecutionPolicy Bypass -File .\tools\check_wikidocs_book.ps1
-```
 
 검증 스크립트는 다음 항목을 확인합니다.
 
