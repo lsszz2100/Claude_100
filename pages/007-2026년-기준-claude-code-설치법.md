@@ -151,3 +151,11 @@ claude doctor
 > **2026년 11월 기준 추가** — 모델 세대가 Claude 5.5(Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)로 바뀌었습니다. Opus 5.5는 v2.1.280, Sonnet 5.5는 v2.1.284, Haiku 5.5는 v2.1.293 이상이 필요합니다. 설치 후 `claude update`로 최신화하세요. 자세한 내용은 Part 12 업데이트 1·4를 참고하세요.
 >
 > 참고한 공식 문서: Models overview https://platform.claude.com/docs/en/models/overview · Model configuration https://code.claude.com/docs/en/model-config
+
+## 다음에 읽으면 좋은 책
+
+- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — Codex CLI 설정과 AGENTS.md, SDK로 개발 흐름을 넓힙니다
+- [n8n AI 자동화 가이드](https://wikidocs.net/book/19485) — Claude API를 붙여 콘텐츠 생성과 알림을 자동화합니다
+- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — MCP와 컨텍스트 관리를 설계 관점에서 정리합니다
+- [말로 만드는 안드로이드 앱](https://wikidocs.net/book/22421) — 코드 없이 앱을 만들어 배포하는 절차를 따라 합니다
+

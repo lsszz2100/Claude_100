@@ -109,3 +109,11 @@ PowerShell 기준으로 다음을 알려줘.
 ### 다음 단계
 
 다음 장에서는 실제 첫 Claude Code 세션에서 어떤 요청을 해야 하는지 다룹니다.
+
+## 다음에 읽으면 좋은 책
+
+- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — Codex CLI 설정과 AGENTS.md, SDK로 개발 흐름을 넓힙니다
+- [n8n AI 자동화 가이드](https://wikidocs.net/book/19485) — Claude API를 붙여 콘텐츠 생성과 알림을 자동화합니다
+- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — MCP와 컨텍스트 관리를 설계 관점에서 정리합니다
+- [말로 만드는 안드로이드 앱](https://wikidocs.net/book/22421) — 코드 없이 앱을 만들어 배포하는 절차를 따라 합니다
+

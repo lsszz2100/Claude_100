@@ -9,6 +9,25 @@
 
 Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, 배포, 운영까지 한 번에 연결하는 실전형 100선 원고입니다.
 
+## 이 책에서 얻는 것 세 줄
+
+- Claude, Claude Code, Web, Desktop, CLI, IDE의 차이에서 시작해 코드 읽기·수정·검증 흐름을 익힙니다.
+- CLAUDE.md, PRD, progress 문서, 세션 관리로 프로젝트를 운영하는 방법을 배웁니다.
+- Skills, Hooks, MCP, Subagents, Agent Teams와 보안·CI/CD·비용 최적화까지 한 흐름으로 이어집니다.
+
+대상 독자: Claude 입문자, 실무 개발자, 자동화 담당자, AI 제품 기획자, 팀 리더.
+
+전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19729), 9,000원
+
+## 목차 미리보기
+
+- 007. 2026년 기준 Claude Code 설치법
+- 101. 명령어 치트시트
+- 118. 팀 도입 가이드
+- 120. 최종 프로젝트 10개
+- Part 12. 2026년 11월 업데이트 — Claude 5.5 세대
+
+
 - 기준일: 2026년 11월 29일 (본문 2026년 5월 기준 + Part 12 업데이트 추가)
 - 저자: AI_Innovation_Studio
 - GitHub: https://github.com/lsszz2100/Claude_100
