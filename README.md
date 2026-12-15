@@ -17,7 +17,7 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 
 대상 독자: Claude 입문자, 실무 개발자, 자동화 담당자, AI 제품 기획자, 팀 리더.
 
-전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19729), 9,000원
+전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/19729) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
 
 ## 목차 미리보기
 
