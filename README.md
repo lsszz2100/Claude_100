@@ -1,124 +1,113 @@
-# Claude 기초부터 고급까지 100
+# Claude: From Beginner to Advanced in 100 Lessons
+
+**English** · [한국어](README.ko.md)
 
 ![Status](https://img.shields.io/badge/status-active-2f6f4e)
 ![License](https://img.shields.io/badge/license-MIT-4b5563)
 ![Format](https://img.shields.io/badge/format-WikiDocs-2563eb)
 ![Author](https://img.shields.io/badge/author-AI_Innovation_Studio-111827)
 
-![Claude 기초부터 고급까지 100 표지](assets/00-cover.png)
+![Claude: From Beginner to Advanced in 100 Lessons — cover](assets/00-cover.png)
 
-Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, 배포, 운영까지 한 번에 연결하는 실전형 100선 원고입니다.
+A 100-lesson hands-on manuscript that connects Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, evaluation, deployment and operations in one flow.
 
-## 이 책에서 얻는 것 세 줄
+> **Language note** — the lessons themselves are written in Korean. The full text is free to read on WikiDocs ([book/19729](https://wikidocs.net/book/19729)); this README is the English introduction to the repository.
 
-- Claude, Claude Code, Web, Desktop, CLI, IDE의 차이에서 시작해 코드 읽기·수정·검증 흐름을 익힙니다.
-- CLAUDE.md, PRD, progress 문서, 세션 관리로 프로젝트를 운영하는 방법을 배웁니다.
-- Skills, Hooks, MCP, Subagents, Agent Teams와 보안·CI/CD·비용 최적화까지 한 흐름으로 이어집니다.
+## What you get in three lines
 
-대상 독자: Claude 입문자, 실무 개발자, 자동화 담당자, AI 제품 기획자, 팀 리더.
+- Start from the differences between Claude, Claude Code, Web, Desktop, CLI and IDE, then learn the read–edit–verify loop for real code.
+- Learn to run a project with `CLAUDE.md`, a PRD, progress documents and session management.
+- Continue into Skills, Hooks, MCP, Subagents and Agent Teams, then security, CI/CD and cost optimization as one workflow.
 
-전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/19729) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
+**Who it is for:** Claude beginners, working developers, automation owners, AI product planners and team leads.
 
-## 목차 미리보기
+**Ebook (PDF · EPUB):** [WikiDocs](https://wikidocs.net/buy/ebook/19729) ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153839) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
 
-- 007 — 2026년 기준 Claude Code 설치법
-- 101 — 명령어 치트시트
-- 118 — 팀 도입 가이드
-- 120 — 최종 프로젝트 10개
-- Part 12. 2026년 11월 업데이트 — Claude 5.5 세대
+## Table of contents preview
 
-함께 읽는 책
+- 007 — Installing Claude Code (2026 edition)
+- 101 — Command cheat sheet
+- 118 — Team adoption guide
+- 120 — Ten final projects
+- Part 12 — November 2026 update: the Claude 5.5 generation
 
-AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본문을 무료로 읽을 수 있고, 전자책으로도 판매합니다.
+## What the book covers
 
-- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843)
-- [처음 시작하는 Gemini Omni](https://wikidocs.net/book/19471) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153770)
-- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — 8,000원 · [예스24](https://www.yes24.com/product/goods/203153777)
-- [n8n AI 자동화 가이드](https://wikidocs.net/book/19485) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153782)
-- [피클 초급자 자동화 프로젝트: 블로그 편](https://wikidocs.net/book/22343) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153790) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
-- [피클 초급자 자동화 프로젝트: 쇼츠 편](https://wikidocs.net/book/22358) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
-- [말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩](https://wikidocs.net/book/22421) — 6,000원
+This repository goes past using Claude as a chat tool and into the workflow of reading, changing and verifying a real project.
 
----
+- Claude basics — how Claude, Claude Code, Web, Desktop, CLI and IDE differ
+- Prompt fundamentals — role, goal, context, constraints, output format
+- Claude Code in practice — reading files, small edits, tests, reviewing Git changes
+- Running a project — `CLAUDE.md`, PRD, progress documents, session management
+- Extending automation — Skills, Hooks, MCP, Subagents, Agent Teams
+- Production — security, CI/CD, Docker, monitoring, cost optimization
+- Appendix — templates, checklists, a WikiDocs publishing guide
 
-- 기준일: 2026년 11월 29일 (본문 2026년 5월 기준 + Part 12 업데이트 추가)
-- 저자: AI_Innovation_Studio
-- GitHub: https://github.com/lsszz2100/Claude_100
-- 라이선스: MIT License
-- 형식: WikiDocs 출판용 Markdown 원고
-- 대상: Claude 입문자, 실무 개발자, 자동화 담당자, AI 제품 기획자, 팀 리더
+## Suggested learning path
 
-바로 보기
+1. 001–010: core concepts of Claude and Claude Code
+2. 011–020: the structure of a good prompt
+3. 021–030: basic Claude Code commands and safe working habits
+4. 031–037: project memory and long-running work
+5. 038–055: prompt patterns by development task
+6. 056–065: IDE, remote work, context and cost management
+7. 066–100: Skills, Hooks, MCP, Subagents, operating strategy
+8. 101–120: field templates, checklists, final projects
 
-- [GitHub 저장소](https://github.com/lsszz2100/Claude_100)
-- [전체 목차](TOC.md)
-- [들어가며](pages/000-preface.md)
-- [명령어 치트시트](pages/101-명령어-치트시트.md)
-- [팀 도입 가이드](pages/118-팀-도입-가이드.md)
-- [최종 프로젝트 10개](pages/120-최종-프로젝트-10개.md)
-- [2026년 11월 업데이트(Claude 5.5 세대)](pages/upd-00-part.md)
+If you already develop software you can start at 031. If your goal is team adoption, read 083 (MCP), 092 (Subagents), 100 (operating strategy) and 118 (team adoption guide) first.
 
-이 책에서 다루는 것
+## Repository structure
 
-이 저장소는 Claude를 단순 대화 도구로 쓰는 단계를 넘어, 실제 프로젝트를 읽고 수정하고 검증하는 작업 흐름까지 다룹니다.
+```
+README.md         English introduction (this file)
+README.ko.md      Korean introduction
+TOC.md            full table of contents for WikiDocs
+pages/            lesson manuscripts
+assets/           cover and chapter images
+tools/            manuscript generation and pre-publish checks
+LICENSE           MIT License
+```
 
-- Claude 입문 — Claude, Claude Code, Web, Desktop, CLI, IDE의 차이
-- 프롬프트 기초 — 역할, 목표, 맥락, 제약, 결과 형식 지정
-- Claude Code 실무 — 파일 읽기, 작은 수정, 테스트, Git 변경 검토
-- 프로젝트 운영 — `CLAUDE.md`, PRD, progress 문서, 세션 관리
-- 자동화 확장 — Skills, Hooks, MCP, Subagents, Agent Teams
-- 프로덕션 — 보안, CI/CD, Docker, 모니터링, 비용 최적화
-- 부록 — 템플릿, 체크리스트, WikiDocs 출판 가이드
+## Verification
 
-추천 학습 경로
+Run the check before committing:
 
-처음 읽는다면 아래 순서를 권장합니다.
-
-1. 001-010: Claude와 Claude Code 기본 개념
-2. 011-020: 좋은 프롬프트의 구조
-3. 021-030: Claude Code 기본 명령과 안전한 작업 습관
-4. 031-037: 프로젝트 메모리와 장기 작업 관리
-5. 038-055: 개발 업무별 프롬프트 패턴
-6. 056-065: IDE, 원격 작업, 컨텍스트, 비용 관리
-7. 066-100: Skills, Hooks, MCP, Subagents, 운영 전략
-8. 101-120: 실무 템플릿, 체크리스트, 최종 프로젝트
-
-개발 경험이 있다면 031번부터 시작해도 됩니다. 팀 도입이 목적이라면 083번 MCP, 092번 Subagents, 100번 운영 전략, 118번 팀 도입 가이드를 먼저 보는 것도 좋습니다.
-
-저장소 구조
-
-README.md
-TOC.md
-pages/
-assets/
-tools/
-LICENSE
-
-- `README.md` — GitHub용 프로젝트 소개
-- `TOC.md` — WikiDocs용 전체 목차
-- `pages/` — 본문 원고
-- `assets/` — 표지와 장별 이미지
-- `tools/` — 원고 생성과 출판 전 검증 스크립트
-- `LICENSE` — MIT License 전문
-
-검증
-
-커밋 전에는 다음 검증을 실행합니다.
-
+```powershell
 powershell -ExecutionPolicy Bypass -File .\tools\check_wikidocs_book.ps1
+```
 
-검증 스크립트는 다음 항목을 확인합니다.
+The script checks for required files and folders, Markdown links and image paths, page numbers against TOC order, empty image files, the permitted author name, token / private key / secret assignment patterns, and document extensions that must not be committed.
 
-- 필수 파일과 폴더 존재 여부
-- Markdown 링크와 이미지 경로
-- 페이지 번호와 TOC 순서
-- 빈 이미지 파일
-- 허용 저자 표기
-- 토큰, private key, secret assignment 패턴
-- 커밋하면 안 되는 문서 확장자
+## Quick links
 
-라이선스
+- [Table of contents](TOC.md)
+- [Preface](pages/000-preface.md)
+- [Command cheat sheet](pages/101-명령어-치트시트.md)
+- [Team adoption guide](pages/118-팀-도입-가이드.md)
+- [Ten final projects](pages/120-최종-프로젝트-10개.md)
+- [November 2026 update — Claude 5.5 generation](pages/upd-00-part.md)
 
-이 저장소는 [MIT License](LICENSE)를 따릅니다.
+## More books from AI_Innovation_Studio
 
-원고, 스크립트, 문서 자산을 사용할 때는 저장소의 `LICENSE` 파일에 포함된 조건을 확인하세요.
+Every book below can be read free on WikiDocs and is also sold as an ebook.
+
+- [GPT & Codex: From Beginner to Advanced in 100 Lessons](https://wikidocs.net/book/20375) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843)
+- [Getting Started with Gemini Omni](https://wikidocs.net/book/19471) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153770)
+- [Claude Architect Certification Study Guide](https://wikidocs.net/book/19518) — ₩8,000 · [Yes24](https://www.yes24.com/product/goods/203153777)
+- [n8n AI Automation Guide](https://wikidocs.net/book/19485) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153782)
+- [Pickle Beginner Automation Project: Blog Edition](https://wikidocs.net/book/22343) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
+- [Pickle Beginner Automation Project: Shorts Edition](https://wikidocs.net/book/22358) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
+- [Android Apps by Talking: Vibe Coding with Google AI Studio](https://wikidocs.net/book/22421) — ₩6,000
+
+## Details
+
+- As of: 2026-11-29 (body written to May 2026, plus the Part 12 update)
+- Author: AI_Innovation_Studio
+- GitHub: https://github.com/lsszz2100/Claude_100
+- License: MIT
+- Format: Markdown manuscript for WikiDocs publishing
+- Audience: Claude beginners, working developers, automation owners, AI product planners, team leads
+
+## License
+
+This repository follows the [MIT License](LICENSE). When you use the manuscript, scripts or documentation assets, check the terms in the repository's `LICENSE` file.
