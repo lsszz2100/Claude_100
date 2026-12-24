@@ -91,13 +91,13 @@ The script checks for required files and folders, Markdown links and image paths
 
 Every book below can be read free on WikiDocs and is also sold as an ebook.
 
-- [GPT & Codex: From Beginner to Advanced in 100 Lessons](https://wikidocs.net/book/20375) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843)
-- [Getting Started with Gemini Omni](https://wikidocs.net/book/19471) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153770)
-- [Claude Architect Certification Study Guide](https://wikidocs.net/book/19518) — ₩8,000 · [Yes24](https://www.yes24.com/product/goods/203153777)
-- [n8n AI Automation Guide](https://wikidocs.net/book/19485) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153782)
+- [GPT & Codex: From Beginner to Advanced in 100 Lessons](https://wikidocs.net/book/20375) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
+- [Getting Started with Gemini Omni](https://wikidocs.net/book/19471) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153770) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903913)
+- [Claude Architect Certification Study Guide](https://wikidocs.net/book/19518) — ₩8,000 · [Yes24](https://www.yes24.com/product/goods/203153777) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903921)
+- [n8n AI Automation Guide](https://wikidocs.net/book/19485) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153782) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904025)
 - [Pickle Beginner Automation Project: Blog Edition](https://wikidocs.net/book/22343) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
 - [Pickle Beginner Automation Project: Shorts Edition](https://wikidocs.net/book/22358) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
-- [Android Apps by Talking: Vibe Coding with Google AI Studio](https://wikidocs.net/book/22421) — ₩6,000
+- [Android Apps by Talking: Vibe Coding with Google AI Studio](https://wikidocs.net/book/22421) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286)
 
 ## Details
 
