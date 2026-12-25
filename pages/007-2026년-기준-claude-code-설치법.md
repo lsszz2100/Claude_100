@@ -150,6 +150,8 @@ claude doctor
 
 > **2026년 11월 기준 추가** — 모델 세대가 Claude 5.5(Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)로 바뀌었습니다. Opus 5.5는 v2.1.280, Sonnet 5.5는 v2.1.284, Haiku 5.5는 v2.1.293 이상이 필요합니다. 설치 후 `claude update`로 최신화하세요. 자세한 내용은 Part 12 업데이트 1·4를 참고하세요.
 >
+> **2026년 12월 기준 추가** — 12월 21일 Opus 5.6과 Sonnet 5.6이 나왔습니다. 설치 절차는 그대로이고, 모델 이름과 요청 규칙만 Part 13을 따르세요.
+>
 > 참고한 공식 문서: Models overview https://platform.claude.com/docs/en/models/overview · Model configuration https://code.claude.com/docs/en/model-config
 
 ## 다음에 읽으면 좋은 책

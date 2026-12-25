@@ -28,6 +28,7 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 - 118 — 팀 도입 가이드
 - 120 — 최종 프로젝트 10개
 - Part 12. 2026년 11월 업데이트 — Claude 5.5 세대
+- Part 13. 2026년 12월 업데이트 — Claude 5.6 세대
 
 함께 읽는 책
 
@@ -43,7 +44,7 @@ AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본�
 
 ---
 
-- 기준일: 2026년 11월 29일 (본문 2026년 5월 기준 + Part 12 업데이트 추가)
+- 기준일: 2026년 12월 26일 (본문 2026년 5월 기준 + Part 12(11월)·Part 13(12월) 업데이트 추가)
 - 저자: AI_Innovation_Studio
 - GitHub: https://github.com/lsszz2100/Claude_100
 - 라이선스: MIT License
@@ -59,6 +60,7 @@ AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본�
 - [팀 도입 가이드](pages/118-팀-도입-가이드.md)
 - [최종 프로젝트 10개](pages/120-최종-프로젝트-10개.md)
 - [2026년 11월 업데이트(Claude 5.5 세대)](pages/upd-00-part.md)
+- [2026년 12월 업데이트(Claude 5.6 세대)](pages/upd13-00-part.md)
 
 이 책에서 다루는 것
 

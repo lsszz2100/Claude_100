@@ -123,6 +123,10 @@
   - [업데이트 5. 공식 프롬프팅 가이드 요약](pages/upd-05-prompting-guide.md)
   - [업데이트 6. 실전 프롬프트 템플릿 20선 (2026년 11월판)](pages/upd-06-prompt-templates-20.md)
   - [업데이트 7. 공식 문서 출처 총람](pages/upd-07-official-sources.md)
+- [Part 13. 2026년 12월 업데이트 — Claude 5.6 세대](pages/upd13-00-part.md)
+  - [업데이트 8. Claude 5.6 세대 — 무엇이 달라졌나](pages/upd13-01-claude-56-models.md)
+  - [업데이트 9. 5.5에서 5.6으로 옮길 때 바뀌는 것](pages/upd13-02-migration-56.md)
+  - [업데이트 10. 요금제·새 기능과 공식 출처](pages/upd13-03-sources.md)
 
 - [부록](pages/101-appendix.md)
   - [101. 명령어 치트시트](pages/101-명령어-치트시트.md)
