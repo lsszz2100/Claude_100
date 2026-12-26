@@ -6,6 +6,7 @@
 ![License](https://img.shields.io/badge/license-MIT-4b5563)
 ![Format](https://img.shields.io/badge/format-WikiDocs-2563eb)
 ![Author](https://img.shields.io/badge/author-AI_Innovation_Studio-111827)
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude_100?style=social)](https://github.com/lsszz2100/Claude_100/stargazers)
 
 ![Claude 기초부터 고급까지 100 표지](assets/00-cover.png)
 
@@ -126,3 +127,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\check_wikidocs_book.ps1
 이 저장소는 [MIT License](LICENSE)를 따릅니다.
 
 원고, 스크립트, 문서 자산을 사용할 때는 저장소의 `LICENSE` 파일에 포함된 조건을 확인하세요.
+
+---
+
+⭐ 이 책이 도움이 되었다면 저장소에 **[Star](https://github.com/lsszz2100/Claude_100/stargazers)** 를 눌러 주세요. 오류 제보·개선 제안은 [Issues](https://github.com/lsszz2100/Claude_100/issues)로 남겨 주시면 확인하겠습니다.

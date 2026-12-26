@@ -6,6 +6,7 @@
 ![License](https://img.shields.io/badge/license-MIT-4b5563)
 ![Format](https://img.shields.io/badge/format-WikiDocs-2563eb)
 ![Author](https://img.shields.io/badge/author-AI_Innovation_Studio-111827)
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude_100?style=social)](https://github.com/lsszz2100/Claude_100/stargazers)
 
 ![Claude: From Beginner to Advanced in 100 Lessons — cover](assets/00-cover.png)
 
@@ -111,3 +112,7 @@ Every book below can be read free on WikiDocs and is also sold as an ebook.
 ## License
 
 This repository follows the [MIT License](LICENSE). When you use the manuscript, scripts or documentation assets, check the terms in the repository's `LICENSE` file.
+
+---
+
+⭐ If this book helps your study, please **[star the repository](https://github.com/lsszz2100/Claude_100/stargazers)**. Corrections and suggestions are welcome in [Issues](https://github.com/lsszz2100/Claude_100/issues).
