@@ -22,6 +22,15 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 
 전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/19729) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
 
+## ⚡ 빠른 시작
+
+1. **무료로 본문 읽기** — [위키독스 book/19729](https://wikidocs.net/book/19729)에서 100개 절 전체를 무료로 읽습니다. 이 저장소의 `pages/`와 같은 내용입니다.
+2. **목차 따라가기** — [TOC.md](TOC.md)를 펼쳐 두고 아래 추천 학습 경로대로 001번부터 읽습니다.
+3. **바로 꺼내 쓰기** — [명령어 치트시트](pages/101-명령어-치트시트.md) · [팀 도입 가이드](pages/118-팀-도입-가이드.md) · [최종 프로젝트 10개](pages/120-최종-프로젝트-10개.md)
+4. **최신 업데이트 먼저 보기** — [2026년 11월(Claude 5.5 세대)](pages/upd-00-part.md) · [2026년 12월(Claude 5.6 세대)](pages/upd13-00-part.md)
+
+처음 읽는다면 001–010 개념 → 011–030 프롬프트와 Claude Code 기본 → 031–065 프로젝트 운영과 업무별 패턴 → 066–100 Skills·Hooks·MCP·Subagents·운영 → 101–120 템플릿과 최종 프로젝트 순서를 권합니다.
+
 ## 목차 미리보기
 
 - 007 — 2026년 기준 Claude Code 설치법
