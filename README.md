@@ -7,6 +7,7 @@
 ![Format](https://img.shields.io/badge/format-WikiDocs-2563eb)
 ![Author](https://img.shields.io/badge/author-AI_Innovation_Studio-111827)
 [![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude_100?style=social)](https://github.com/lsszz2100/Claude_100/stargazers)
+[![Listed in awesome-claude-code-toolkit](https://img.shields.io/badge/awesome--claude--code--toolkit-listed-6b4fbb.svg)](https://github.com/rohitg00/awesome-claude-code-toolkit)
 
 ![Claude 기초부터 고급까지 100 표지](assets/00-cover.png)
 
