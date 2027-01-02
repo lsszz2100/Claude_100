@@ -23,6 +23,8 @@ Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, �
 
 전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/19729) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
 
+영상 강의(유료): 인프런 [클로드 코드 완전 입문](https://www.inflearn.com/course/a-complete-beginners-1?cid=346198&utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102)(5강, 41분) · [클로드 코드 2탄 — 스킬·서브에이전트](https://www.inflearn.com/course/claude-code-part-2-b?cid=346492&utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102)(5강, 32분 28초) · [바이브 코딩 1인 서비스 출시](https://www.inflearn.com/course/launching-a-one-pers?cid=346549&utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102)(9강, 66분 58초, 2027-01-02 오픈) · 유데미 [Claude Code in Practice](https://www.udemy.com/course/claude-code-in-practice/?utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102)(영어, 5강)
+
 ## ⚡ 빠른 시작
 
 1. **무료로 본문 읽기** — [위키독스 book/19729](https://wikidocs.net/book/19729)에서 100개 절 전체를 무료로 읽습니다. 이 저장소의 `pages/`와 같은 내용입니다.

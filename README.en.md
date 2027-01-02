@@ -25,6 +25,8 @@ A 100-lesson hands-on manuscript that connects Claude, Claude Code, MCP, Skills,
 
 **Ebook (PDF · EPUB):** [WikiDocs](https://wikidocs.net/buy/ebook/19729) ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153839) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851)
 
+**Video courses (paid):** Inflearn (Korean) — [Claude Code from Install to First Automation](https://www.inflearn.com/course/a-complete-beginners-1?cid=346198&utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102) (5 lectures, 41 min) · [Part 2: Skills and Subagents](https://www.inflearn.com/course/claude-code-part-2-b?cid=346492&utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102) (5 lectures, 32 min) · [Launching a One-Person Service with Vibe Coding](https://www.inflearn.com/course/launching-a-one-pers?cid=346549&utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102) (9 lectures, 67 min, opened 2027-01-02) · Udemy — [Claude Code in Practice](https://www.udemy.com/course/claude-code-in-practice/?utm_source=github&utm_medium=repo_readme&utm_campaign=course_hub_0102) (English, 5 lectures)
+
 ## Table of contents preview
 
 - 007 — Installing Claude Code (2026 edition)
