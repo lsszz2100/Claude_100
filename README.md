@@ -1,6 +1,8 @@
-# Claude 기초부터 고급까지 100
+<div align="center">
 
-**한국어** · [English](README.en.md)
+# Claude: From Beginner to Advanced in 100 Lessons
+
+**A free 100-lesson hands-on handbook that connects Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, evaluation, deployment and operations in one flow.**
 
 ![Status](https://img.shields.io/badge/status-active-2f6f4e)
 ![License](https://img.shields.io/badge/license-MIT-4b5563)
@@ -9,7 +11,14 @@
 [![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude_100?style=social)](https://github.com/lsszz2100/Claude_100/stargazers)
 [![Listed in awesome-claude-code-toolkit](https://img.shields.io/badge/awesome--claude--code--toolkit-listed-6b4fbb.svg)](https://github.com/rohitg00/awesome-claude-code-toolkit)
 
-![Claude 기초부터 고급까지 100 표지](assets/00-cover.png)
+[**📖 Read all 100 lessons free →**](https://wikidocs.net/book/19729) &nbsp;·&nbsp; [**⚡ Command cheat sheet**](pages/101-명령어-치트시트.md) &nbsp;·&nbsp; [English introduction](README.en.md)
+
+<img src="assets/00-cover.png" alt="Claude: From Beginner to Advanced in 100 Lessons — cover" width="360">
+
+</div>
+
+> **한국어** — 아래는 한국어 본문입니다. 영어 소개는 [README.en.md](README.en.md)를 보세요.
+> 이 책은 위키독스 [book/19729](https://wikidocs.net/book/19729)에서 100개 절 전체를 무료로 읽을 수 있고, [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)에 등재되어 있습니다.
 
 Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, 배포, 운영까지 한 번에 연결하는 실전형 100선 원고입니다.
 
